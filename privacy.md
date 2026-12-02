@@ -1,34 +1,48 @@
 ---
-title: Privacy Policy — Tenfory
+title: Privacy policy, Tenfory
 ---
 
-# Privacy Policy
+# Privacy policy
 
-**Effective date:** November 2026
+**Effective date:** December 2026
 
-Tenfory ("the app") shows your own tax documents on your own devices. It is built so that your tax data never reaches the developer or anyone else.
+Tenfory ("the app") shows your own tax documents on your own devices. The developer does not receive your tax data.
 
-## The developer collects nothing
+## What the developer collects
 
-- The app does not collect, transmit, sell or share any personal data, tax data, usage data, device identifiers or location.
+- The developer does not collect, sell or share any personal data, tax data, usage data, device identifiers or location.
 - The app contains no analytics, advertising, crash-reporting or other third-party code.
-- The app makes no network requests. There is no Tenfory server and no account.
+- There is no Tenfory server and no account.
 
 ## Where your data stays
 
-- **Reading documents.** The PDFs you choose are read on your device with Apple's PDFKit and Vision frameworks. The app reads only files you pick in the system file picker or drop onto it.
-- **Saving.** The figures read from your documents, and anything you enter, are saved as files in the app's folder in your own iCloud Drive, so they appear on your other devices signed in to the same Apple Account. If iCloud Drive is off, they are saved on the device only. iCloud storage is provided by Apple under Apple's privacy policy; the developer has no access to it.
-- **Settings.** Display preferences (such as light or dark appearance) are stored on the device.
-- **App lock (optional).** In Settings you can have the app ask for Face ID, Touch ID or your device passcode before it shows your taxes. The check is done by your device. The app is told only whether it succeeded; it never receives or stores your face, fingerprint or passcode. The lock keeps other people who use your unlocked device out of the app. It is not a second layer of encryption: your saved files are protected by your device and your iCloud account, as described above.
+- **Reading documents.** The PDFs you choose are read on your device with Apple's PDFKit and Vision frameworks. The app reads only files you pick in the system file picker or drop onto it. The app never sends the documents, their text, their file names or their paths anywhere.
+- **Saving.** The figures read from your documents, and anything you enter, are saved as files in the app's folder in your own iCloud Drive, so they appear on your other devices signed in to the same Apple Account. If iCloud Drive is off, they are saved on the device only. iCloud storage is provided by Apple under Apple's privacy policy. The developer has no access to it.
+- **Settings.** Display preferences (such as light or dark appearance), the app lock setting and the Ask settings are stored on the device.
+- **App lock (optional).** In Settings you can have the app ask for Face ID, Touch ID or your device passcode before it shows your taxes. The check is done by your device. The app is told only whether it succeeded. It never receives or stores your face, fingerprint or passcode. The lock keeps other people who use your unlocked device out of the app. This lock is for the app. Your saved files are protected by your device and your iCloud account, as described above.
 - **Sample data** is built into the app, kept in memory and never saved.
+
+## Ask (optional, off by default)
+
+You can use Ask to type a question about your saved returns and read a short answer. Ask needs iOS 27 or macOS 27 and Apple Private Cloud Compute, which is not available on every device. Private Cloud Compute will run Apple's model on Apple's servers.
+
+- **When anything is sent.** Ask is off until you turn it on. Before you turn it on, you can read what Ask will send. The setting is separate on each device and does not sync. Once Ask is on, the app will send data only when you ask a question.
+- **What is sent.** Your question, and the figures the app has already worked out from your saved returns: amounts, years, changes between years, and which figures are missing.
+- **Names.** Before anything leaves your device, the app will swap the names of people, employers, banks and other institutions for labels such as "Filer 1" or "Employer 1". If you have grouped several names as one source, they all get the same label. The app will do the same for every saved name in your question. If you use a nickname the app doesn't know, it will be sent as you typed it. When the answer comes back, the app will put your saved names back in place of the labels on your device, so you see the names you know.
+- **What is not sent.** The app will not send your documents, their text, file names, file paths, Social Security numbers, account numbers, addresses or notes.
+- **One question at a time.** Each question is sent on its own. Your earlier questions and answers are not sent again.
+- **Where it goes.** The request goes to Apple Private Cloud Compute through Apple's Foundation Models framework. The developer does not receive your question, your figures or the answer. Apple says the data processed in Private Cloud Compute is not stored or made accessible to Apple, and is processed only to fulfill your request.
+- **Your control.** You can turn Ask off in Settings at any time, and the app will send nothing for Ask from then on. If you lock the app or switch between sample data and My Taxes, the app will stop a request in progress and clear the answer on screen. On iPhone and iPad, leaving the app also stops a request.
+- **Sample data.** When you ask about the sample data, the app will send the made-up household's figures. None of yours are sent.
 
 ## Your control
 
-- **Delete:** Settings → "Clear imported records" or "Reset everything" removes saved data. Deleting the app removes what is saved on the device; data in iCloud Drive stays until you delete the app's folder there.
+- **Ask:** Turn Ask off in Settings at any time.
+- **Delete:** In Settings, under Erase, "Clear imported documents" or "Reset everything" will remove your saved data. Deleting the app removes what is saved on the device. Data in iCloud Drive stays until you delete the app's folder there.
 
 ## Children
 
-The app is not directed at children and collects no data from anyone.
+The app is not directed at children. The developer collects no data from anyone.
 
 ## Changes
 
