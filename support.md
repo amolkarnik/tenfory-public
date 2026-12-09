@@ -34,10 +34,10 @@ In Settings, turn off Ask Tenfory. Tenfory will send nothing for Ask from then o
 Ask needs iOS 27 or macOS 27 and Apple Private Cloud Compute, which is not available on every device. If Ask says it is not available, you can use the rest of Tenfory as usual.
 
 ### Where is my data stored?
-In the app's folder in your iCloud Drive, or on the device if iCloud Drive is off. Nothing is sent to the developer. See the [privacy policy](privacy.html).
+When iCloud Drive is available, Tenfory automatically saves in its folder in your iCloud Drive (and merges earlier local saves from that device), or on the device if iCloud Drive is off. In Settings, you can also choose a custom folder. Nothing is sent to the developer. See the [privacy policy](privacy.html).
 
 ### How do I move my data to a new device?
 Sign in to the same Apple Account with iCloud Drive on; the data appears automatically.
 
 ### How do I delete everything?
-In Settings, under Erase, choose "Reset everything". You can also delete the app's folder in iCloud Drive.
+In Settings, under Erase, choose "Reset everything". You can also delete the app's folder in iCloud Drive or your custom folder.
